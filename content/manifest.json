@@ -1,13 +1,13 @@
 {
-  "version": "1.3.2",
+  "version": "1.3.3",
   "minimumAppVersion": "1.0.0",
-  "lastUpdated": "2026-10-28T00:00:00Z",
+  "lastUpdated": "2026-12-02T00:00:00Z",
   "contentFiles": {
     "emergencyCoachScripts_en": {
       "filename": "emergencycoachscripts.json",
       "path": "content/en/emergencycoachscripts.json",
       "required": true,
-      "sha256Checksum": "b7571dc54180691e3108bfbab8ea63c53a80e9afd92cc0adfa89078d9066a6d6"
+      "sha256Checksum": "c34fac3bb7145d98ec5ec697ed2ea92c207211c8d98235c8a08a924ec2f74602"
     },
     "libraryCategories_en": {
       "filename": "library_categories.json",
@@ -84,7 +84,7 @@
         "content/en/library_topics/screen_time.json": "70b12f54fa6b9e8a120e157c75deaab4e19511b01e95f133ce6689fc1d047083",
         "content/en/library_topics/change.json": "f720efba21076de29eb9c51c1a4415cf80f32e4a2c13efc3982121742d6b1b32",
         "content/en/library_topics/discipline.json": "90d485bc6c30960262a918c521a33334a8693af8311fbb78dc8119c9dece9768",
-        "content/en/library_topics/potty_training.json": "2e52b283202e9cceb556dc90f2800b67c45771ce34f02abd1ffaeabf919cbda3",
+        "content/en/library_topics/potty_training.json": "07083c5ee758f1941f4f2e5f48007778495f237063af596293896654a38af28d",
         "content/en/library_topics/confidence.json": "fe3a73941c8d779819430bfeedba1a1ac3a8da0f69867b8313d276c01a2ea5ce",
         "content/en/library_topics/defiance.json": "e0cd4a3a5c116419766dbed6f3d3e661ea2c05d44ad8d8d89cef2741ae30d6b0",
         "content/en/library_topics/rudeness.json": "49abda4b8893454a889f9e21e3e2c39dcf19c9cea1736f9602f1bd8344b1ebe8",
@@ -102,7 +102,7 @@
       "filename": "emergencycoachscripts.json",
       "path": "content/es/emergencycoachscripts.json",
       "required": true,
-      "sha256Checksum": "72689f5d8946fb8a04d7b254a959eb16f885b982099ad5aa9dbca5a93244e0a4"
+      "sha256Checksum": "740879088c6330d46ea7e811c7a5016862d2522e45aa5d070e81eaf6edcf34c8"
     },
     "libraryCategories_es": {
       "filename": "library_categories.json",
@@ -173,7 +173,7 @@
         "content/es/library_topics/screen_time.json": "735274d0875d95f276e237bdbdc701e767daaf4af4163fc163976cd083fa9d00",
         "content/es/library_topics/change.json": "590b8129d7572d935933beee5d77a3d4b5520a4ba7e447a8b063e9db16db551e",
         "content/es/library_topics/discipline.json": "ead9d5443a109b8a9065d53234b71886f7756ae381b4787506993aef542ebfa4",
-        "content/es/library_topics/potty_training.json": "1a110c25c41c22d640bf7c7d2a877e7f4dd18bd54ca4d8ca1072b77793468c3f",
+        "content/es/library_topics/potty_training.json": "fc21e3c4980c731f7bd28971e5f968d69fa0b1cd6353de174b201f0810b8b37a",
         "content/es/library_topics/confidence.json": "d4fdf69776fa3373cc4e4489d1b540db64963bafc725dfe35b459355eac35825",
         "content/es/library_topics/defiance.json": "1c6185f324984331458aaed63cbd6614f28bcd4f5b9c1b1972a27f54f8c1323a",
         "content/es/library_topics/rudeness.json": "8966a6ea67b104f0e27abc1fb197ee2d0039e21f67dfb9c14203a77fa45e6beb",
@@ -191,7 +191,7 @@
       "filename": "emergencycoachscripts.json",
       "path": "content/de/emergencycoachscripts.json",
       "required": true,
-      "sha256Checksum": "b56b1829c5142aac9a08d6757b1c2b6026718b7beffaf2155ff759a6982f6f9b"
+      "sha256Checksum": "87de8c5bf03a43a60a58497a97f4e62b25115d3ed0a13451982439d0b4fe5d44"
     },
     "libraryCategories_de": {
       "filename": "library_categories.json",
@@ -262,7 +262,7 @@
         "content/de/library_topics/screen_time.json": "a7aaa86d537f42e4c79e7eb0c82a8f980d3ba8643eefe72ec86532aedcaa2a8d",
         "content/de/library_topics/change.json": "712cdc1046874a00cb45816c56edac0114cb24cd987e41d783af72af64ea4a79",
         "content/de/library_topics/discipline.json": "54ed6b59dde54933985b0d19fb008e81034a1f5b55e47c68194cd2e19802dba3",
-        "content/de/library_topics/potty_training.json": "854a1f5677fabff6f6bd4d0c34717f3e326bfac3fc228447084f08fde16424dd",
+        "content/de/library_topics/potty_training.json": "45df3a77fda3589f91d6228b8e50060d9cf0c7142490c2bea78ce8e0a2e06e11",
         "content/de/library_topics/confidence.json": "d6bfb51cb9739b5f7b5179d176746def30aae0368d8ad2ea6e678a978e9ab65b",
         "content/de/library_topics/defiance.json": "3d6750134a900a6d5f7c301869e9a6337f0214948b9b823cfa77d7cee36aa893",
         "content/de/library_topics/rudeness.json": "29fc0deedb4d7fea04e2c16e125e6064d98fb78ad3e895910cdf02912f4ff6ce",
