@@ -1,5 +1,5 @@
 {
-  "version": "1.3.3",
+  "version": "1.3.4",
   "minimumAppVersion": "1.0.0",
   "lastUpdated": "2026-12-02T00:00:00Z",
   "contentFiles": {
@@ -73,7 +73,7 @@
       "fileChecksums": {
         "content/en/library_topics/parenting_foundations.json": "0b4ec22cfb8f01d0922d1bd1d7d2f2ffd2903d5138ff3c324beb53219651880d",
         "content/en/library_topics/child.json": "e9a1a694f291ba305433ddc89a1e6321725bbbe8574788f1ccdd7f4b4ac78a27",
-        "content/en/library_topics/tantrums.json": "dc453686ff6f606c03969eb4b0b05258234fb3b76054f9423f7a0511e20ef3fe",
+        "content/en/library_topics/tantrums.json": "47b20a6088c0efd9ea8f196b32d05201407fb5dee0fdaa80948e2a45a6ae2031",
         "content/en/library_topics/lying.json": "0f32f52668fd0ba9d435a92a15f5cbfec99657aef4efdbdcd829ab41fb73d61e",
         "content/en/library_topics/whining.json": "c0f79606cc5c78cd9b6803b635a6143d31121db199dd6fd4578e355ec24349fb",
         "content/en/library_topics/winning.json": "b1dcbf51819920c6452e23be7329986500ea4958ef721c44ed2ecc5d3b1fd586",
@@ -83,7 +83,7 @@
         "content/en/library_topics/sleep.json": "dd28632a68ae0dad10d7e61baa7cf3cfc3bfb3f69d71c893408be9706cc684b2",
         "content/en/library_topics/screen_time.json": "70b12f54fa6b9e8a120e157c75deaab4e19511b01e95f133ce6689fc1d047083",
         "content/en/library_topics/change.json": "f720efba21076de29eb9c51c1a4415cf80f32e4a2c13efc3982121742d6b1b32",
-        "content/en/library_topics/discipline.json": "90d485bc6c30960262a918c521a33334a8693af8311fbb78dc8119c9dece9768",
+        "content/en/library_topics/discipline.json": "9c6c768e362654590b310aebde0d5a75b8a84cbaad576802310a4c2fe803d297",
         "content/en/library_topics/potty_training.json": "07083c5ee758f1941f4f2e5f48007778495f237063af596293896654a38af28d",
         "content/en/library_topics/confidence.json": "fe3a73941c8d779819430bfeedba1a1ac3a8da0f69867b8313d276c01a2ea5ce",
         "content/en/library_topics/defiance.json": "e0cd4a3a5c116419766dbed6f3d3e661ea2c05d44ad8d8d89cef2741ae30d6b0",
@@ -162,7 +162,7 @@
       "fileChecksums": {
         "content/es/library_topics/parenting_foundations.json": "6034a6772505b99ada2aa16726565ad2ad70f1080f7d185b5d91c0270b1879b1",
         "content/es/library_topics/child.json": "2bb8dc77505c6be5942999d5fd57043e3db2c1eb6f58decec1a787b42099f54e",
-        "content/es/library_topics/tantrums.json": "c286b1878d2dfead9de3105e4e41fc903d8ccd9e836ac55a85de1a18979f325c",
+        "content/es/library_topics/tantrums.json": "72419be1c6e5fcf1db9fca5cf21e6b9b2c9ee657fbcde1b0f01dbec1f4a09bb5",
         "content/es/library_topics/lying.json": "a0ef00a81e66c6655199b88892eaa5e5c9eba0db10dbe5387953eac7fe380f58",
         "content/es/library_topics/whining.json": "c4e7bd889143bc254f5cf02c9b4096d610fa74b2f9b700df94ca3adc036b08e3",
         "content/es/library_topics/winning.json": "b4d0b120389b3bbb624a20221081d0a91b8d6e69d25d8c629edc4fd3770ce292",
@@ -172,7 +172,7 @@
         "content/es/library_topics/sleep.json": "3ac880b4030d742be4afa4d95004f9c9ff4e19d081c16fc465026c432526098f",
         "content/es/library_topics/screen_time.json": "735274d0875d95f276e237bdbdc701e767daaf4af4163fc163976cd083fa9d00",
         "content/es/library_topics/change.json": "590b8129d7572d935933beee5d77a3d4b5520a4ba7e447a8b063e9db16db551e",
-        "content/es/library_topics/discipline.json": "ead9d5443a109b8a9065d53234b71886f7756ae381b4787506993aef542ebfa4",
+        "content/es/library_topics/discipline.json": "03006021a01dc5669ec5d22ecfe077d420cf17dbda6a01c8c9b5e211536c03bc",
         "content/es/library_topics/potty_training.json": "fc21e3c4980c731f7bd28971e5f968d69fa0b1cd6353de174b201f0810b8b37a",
         "content/es/library_topics/confidence.json": "d4fdf69776fa3373cc4e4489d1b540db64963bafc725dfe35b459355eac35825",
         "content/es/library_topics/defiance.json": "1c6185f324984331458aaed63cbd6614f28bcd4f5b9c1b1972a27f54f8c1323a",
@@ -251,7 +251,7 @@
       "fileChecksums": {
         "content/de/library_topics/parenting_foundations.json": "0cea5628e2d075fcb75dfb53556b89a90e6ad9d9e568ee571ae21f5f72fbc0e0",
         "content/de/library_topics/child.json": "06f6e2a17f0baee57084f2e87a64e9b6028c81ca83d3818dbd256a0374c3eb0a",
-        "content/de/library_topics/tantrums.json": "491647b4686facfb72507fc0ee586879ca5467967a718a9eac41bdb0300d28b1",
+        "content/de/library_topics/tantrums.json": "ef89ec9e4af13eeb502312d2049c2438b7a3c4f0a847239d6bb4d7b89154c77e",
         "content/de/library_topics/lying.json": "657a9b7715149c7dee1b4b27108cfe93f70f3eee8507582e1c771cf6c921df55",
         "content/de/library_topics/whining.json": "b555f2279cd2b9eba090c5f07b763f7099babdb06a1f384f95abb252b87e0802",
         "content/de/library_topics/winning.json": "56e8990fc86924bd92c0fbb149fb23475fb1dee5ffec915b76ae5bc8403b0c16",
@@ -261,7 +261,7 @@
         "content/de/library_topics/sleep.json": "c4f3cf3e6aa20a8f9a3aa8439273cb354d641ccdf74a884fd80c3ee4bb2257f9",
         "content/de/library_topics/screen_time.json": "a7aaa86d537f42e4c79e7eb0c82a8f980d3ba8643eefe72ec86532aedcaa2a8d",
         "content/de/library_topics/change.json": "712cdc1046874a00cb45816c56edac0114cb24cd987e41d783af72af64ea4a79",
-        "content/de/library_topics/discipline.json": "54ed6b59dde54933985b0d19fb008e81034a1f5b55e47c68194cd2e19802dba3",
+        "content/de/library_topics/discipline.json": "27487909817a80cfaa71b9fd60b8a20cdb313593d11925405a93d16f1af9fb31",
         "content/de/library_topics/potty_training.json": "45df3a77fda3589f91d6228b8e50060d9cf0c7142490c2bea78ce8e0a2e06e11",
         "content/de/library_topics/confidence.json": "d6bfb51cb9739b5f7b5179d176746def30aae0368d8ad2ea6e678a978e9ab65b",
         "content/de/library_topics/defiance.json": "3d6750134a900a6d5f7c301869e9a6337f0214948b9b823cfa77d7cee36aa893",
