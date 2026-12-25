@@ -138,7 +138,7 @@
           "name": "Anerkennung und Handlung",
           "difficulty": "mittel",
           "timeRequired": "5-10 Minuten",
-          "why_it_works": "Zeigst du sein Gefühl an und hältst trotzdem am Plan fest, merkt dein Kind, dass du auch große Emotionen aushältst und trotzdem mit Routine für Sicherheit sorgst.",
+          "why_it_works": "Erkennst du sein Gefühl an und hältst trotzdem am Plan fest, merkt dein Kind, dass du auch große Emotionen aushältst und trotzdem mit Routine für Sicherheit sorgst.",
           "script": [
             "Ich merk, heute fällt dir was an der Schule richtig schwer.",
             "UND Schule ist trotzdem dran. Komm, wir machen dich fertig.",
@@ -556,7 +556,7 @@
             "Die Hausaufgaben fühlen sich gerade riesig an, stimmt's?",
             "Komm, wir schauen sie uns zusammen an und teilen sie in kleine Häppchen auf.",
             "Du musst nicht alles auf einmal schaffen. Nur ein kleines Stück.",
-            "Ich glaub dir, dass du das packst, wenn wir's kleinschneiden."
+            "Ich glaub dran, dass du das packst, wenn wir's kleinschneiden."
           ],
           "mantra": "Große Aufgaben fühlen sich für Kinder unmöglich an. Ich kann zeigen, dass es doch geht."
         },
@@ -1984,7 +1984,7 @@
           "timeRequired": "sofort",
           "why_it_works": "Eine Anweisung, quer über den Spielplatz gerufen, startet meistens eine Verfolgungsjagd. Hinzugehen und auf Augenhöhe zu sprechen, bevor du die Grenze benennst, verhindert, dass daraus ein Fang-mich-doch wird.",
           "script": [
-            "Ich komm zu dir rüber, um dir das zu sagen, nicht von der Bank aus rufen.",
+            "Ich komm zu dir rüber, um dir das zu sagen, statt von der Bank aus zu rufen.",
             "Die Spielzeit endet jetzt. Der Teil ändert sich nicht.",
             "Willst du wie eine Rakete zum Auto zischen, oder gehen wir langsam zusammen?",
             "Ich bleib so oder so direkt neben dir."
@@ -1996,7 +1996,7 @@
           "name": "Erst den Wunsch bestätigen, dann die Grenze",
           "difficulty": "einfach",
           "timeRequired": "sofort",
-          "why_it_works": "Voll und zuerst zu benennen, wie sehr es weiterspielen wollte, lässt den Protest, der danach kommt, meistens kleiner werden, ein Kind, das sich verstanden fühlt, hat weniger, wogegen es ankämpfen muss.",
+          "why_it_works": "Voll und zuerst zu benennen, wie sehr es weiterspielen wollte, lässt den Protest, der danach kommt, meistens kleiner werden. Ein Kind, das sich verstanden fühlt, hat weniger, wogegen es ankämpfen muss.",
           "script": [
             "Du würdest den ganzen Nachmittag auf diesem Klettergerüst bleiben, wenn es nach dir ginge.",
             "Etwas so Schönes zu verlassen ist wirklich schwer. Kein Wunder, dass du aufgebracht bist.",

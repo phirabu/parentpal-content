@@ -1,7 +1,7 @@
 {
-  "version": "1.3.4",
+  "version": "1.3.5",
   "minimumAppVersion": "1.0.0",
-  "lastUpdated": "2026-12-02T00:00:00Z",
+  "lastUpdated": "2026-12-25T00:00:00Z",
   "contentFiles": {
     "emergencyCoachScripts_en": {
       "filename": "emergencycoachscripts.json",
@@ -102,7 +102,7 @@
       "filename": "emergencycoachscripts.json",
       "path": "content/es/emergencycoachscripts.json",
       "required": true,
-      "sha256Checksum": "740879088c6330d46ea7e811c7a5016862d2522e45aa5d070e81eaf6edcf34c8"
+      "sha256Checksum": "844145378b3a0029fdd9eaa30c3f01182529681c368645c5d17793a1b0b6c9c1"
     },
     "libraryCategories_es": {
       "filename": "library_categories.json",
@@ -191,7 +191,7 @@
       "filename": "emergencycoachscripts.json",
       "path": "content/de/emergencycoachscripts.json",
       "required": true,
-      "sha256Checksum": "87de8c5bf03a43a60a58497a97f4e62b25115d3ed0a13451982439d0b4fe5d44"
+      "sha256Checksum": "8607e58bca4d242f8336042083bc782d942af5f3b15d7c7f29dce06c9a09ae6e"
     },
     "libraryCategories_de": {
       "filename": "library_categories.json",

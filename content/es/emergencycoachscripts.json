@@ -197,7 +197,7 @@
           "name": "Mantente Calmada + Reflexiona",
           "difficulty": "intermedio",
           "timeRequired": "inmediato",
-          "why_it_works": "Mantenerte calmada frente a las palabras que duelen modela la regulación emocional, y le muestra que sus grandes sentimientos no pueden alejarte ni cambiar tus límites.",
+          "why_it_works": "Mantener la calma frente a las palabras que duelen modela la regulación emocional, y le muestra que sus grandes sentimientos no pueden alejarte ni cambiar tus límites.",
           "script": [
             "Estás muy enojado conmigo ahora mismo. Te gustaría que yo cambiara de opinión.",
             "Está perfectamente bien estar enojado conmigo. Puedo con eso.",
@@ -1627,7 +1627,7 @@
           "script": [
             "De verdad no quieres. Cuéntame qué es lo peor de esto.",
             "Ojalá esto no tuviera que pasar ahora mismo. Te entiendo.",
-            "Eso no cambia. Tú eliges. ¿caminamos al coche, o te llevo cargado como un saco de papas?",
+            "Eso no cambia. Tú eliges. ¿Caminamos al coche, o te llevo cargado como un saco de papas?",
             "Eso fue un sentimiento grande con muy mal tono. Dilo otra vez, te escucho."
           ],
           "mantra": "No tengo que ganar esto. Solo tengo que sostenerlo. El público no tiene voto aquí."
@@ -1641,7 +1641,7 @@
           "script": [
             "Aquí no me están juzgando. Mi hijo me necesita a mí, no un espectáculo para el pasillo.",
             "Ojalá pudiéramos quedarnos. Es DIFICILÍSIMO dejar de divertirse.",
-            "Eso ya no cambia. Tú eliges cómo llegamos. ¿saltando como una rana, o subido a mis hombros?",
+            "Eso ya no cambia. Tú eliges cómo llegamos. ¿Saltando como una rana, o subido a mis hombros?",
             "Hablamos más de esto en el coche."
           ],
           "mantra": "Los desconocidos se van. Lo que se queda es la manera en que trato a mi hijo."
@@ -1760,7 +1760,7 @@
           "script": [
             "Explícame tu regla aquí. ¿Qué hace que una hoja pase de estar bien a estar arruinada?",
             "¿Es cualquier error, o solo este?",
-            "Ah. ¿o sea que una respuesta mal borra todo lo demás que está bien en la hoja?",
+            "Ah. ¿O sea que una respuesta mal borra todo lo demás que está bien en la hoja?",
             "No tienes que contestar. Solo quería entender cómo funciona esa regla."
           ],
           "mantra": "No necesito ganar esto. La curiosidad se encarga de todo."
@@ -1878,7 +1878,7 @@
           "timeRequired": "inmediato",
           "why_it_works": "Darle un pedacito real de control, como quién sostiene el cepillo o qué dientes van primero, convierte una tarea que se le hace en una que se hace con él, y eso baja las ganas de pelear.",
           "script": [
-            "Tú eliges. ¿arriba primero o abajo primero?",
+            "Tú eliges. ¿Arriba primero o abajo primero?",
             "Lo sostienes tú y vas primero. Yo termino después.",
             "¿Quieres contar a cuántos dientes llegamos hoy?",
             "Tú haces la parte difícil. Yo solo ayudo al final."
@@ -1925,7 +1925,7 @@
           "why_it_works": "Ofrecer una elección real sobre el orden o la manera de vestirse, nunca sobre si sucede, le da una voz pequeña y genuina sin reabrir lo único que no está en negociación.",
           "script": [
             "No hace falta que te apetezca. Vestirte va a pasar de todas formas.",
-            "Tú eliges la camiseta. ¿la de rayas o la lisa?",
+            "Tú eliges la camiseta. ¿La de rayas o la lisa?",
             "¿Te vistes en la cama, o hacemos una carrera hasta la alfombra?",
             "¿Calcetines o camiseta primero? Esa parte la manejas tú."
           ],
