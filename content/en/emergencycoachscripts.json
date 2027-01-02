@@ -2138,6 +2138,126 @@
           "mantra": "The real learning happens later, in private, not in front of anyone else."
         }
       ]
+    },
+    {
+      "id": "hitting_while_laughing",
+      "title": "When Your Child Hits and Laughs",
+      "scenario": "Your child hits you with a grin, or out of nowhere, and does it again right after you said no",
+      "icon": "✋",
+      "ageRange": "2-6 years",
+      "moment": "big_feelings",
+      "prevention_tips": [
+        "Agree on one short sentence with everyone who looks after your child",
+        "Notice when it happens: a full room, a long day, or while you're busy with something else",
+        "Practice other ways to say \"play with me\": a tap on the arm, a high five, \"chase me\"",
+        "Start a wild game yourself now and then, with a clear beginning and a clear end",
+        "Talk about the hitting later, in one sentence, not right after it",
+        "If someone gets injured, or it doesn't ease over several weeks, talk to your pediatrician"
+      ],
+      "strategies": [
+        {
+          "id": "block_and_stay_plain",
+          "name": "Block and Stay Plain",
+          "difficulty": "easy",
+          "timeRequired": "immediate",
+          "why_it_works": "A laugh while hitting doesn't have to be mean. It can be excitement, nerves or curiosity about what you'll do. A big reaction makes the moment more interesting. A calm arm and few words make it less so.",
+          "script": [
+            "Stop. My hand is in the way. No hitting.",
+            "You're laughing. I'm not. That hurt.",
+            "I'm holding my arm here, so you can't hit me.",
+            "Hands down. Then we can go on."
+          ],
+          "mantra": "The laugh is not an insult. I can be the boring part of this moment."
+        },
+        {
+          "id": "when_it_happens_again",
+          "name": "When It Happens Again",
+          "difficulty": "intermediate",
+          "timeRequired": "immediate",
+          "why_it_works": "Saying the same sentence again, only louder, rarely helps a small child stop. After the first sentence, your body does the talking. A little distance is not a punishment. It shows that you mean it, and that you come back.",
+          "script": [
+            "You hit again. Now I'm moving away.",
+            "I'm sitting over here. I can still see you.",
+            "I don't play when you hit.",
+            "I'm coming back now. We'll try again."
+          ],
+          "mantra": "I said it once. Now I do it. I don't need a better sentence."
+        },
+        {
+          "id": "give_the_hands_a_game",
+          "name": "Give the Hands a Game",
+          "difficulty": "easy",
+          "timeRequired": "5-10 minutes",
+          "why_it_works": "Some children hit because they want you, not because they're angry. This shows them another way to ask. Wait until the hitting has stopped, so that hitting isn't what starts the game.",
+          "script": [
+            "Do you want to play with me? Then say: \"Play with me!\"",
+            "Give me a high five. Right here, on my hand.",
+            "Now push my hands. As hard as you can!",
+            "Last push. Three, two, one, done."
+          ],
+          "mantra": "Maybe my child wants me, not a fight. I can show a better way to ask."
+        }
+      ]
+    },
+    {
+      "id": "after_goodnight",
+      "title": "After You Said Goodnight",
+      "scenario": "The light is off, and your child calls you, comes out of the room, wants one more thing, or can't fall asleep without you",
+      "icon": "🚪",
+      "ageRange": "2-8 years",
+      "moment": "bedtime",
+      "prevention_tips": [
+        "Ask about the last wishes before the light goes off: drink, toilet, cuddle, stuffed animal",
+        "Tell your child during the day what happens after goodnight",
+        "From about 3 years: give your child one card for one extra wish. Once it's used, it's used",
+        "Decide before the evening whether you'll stay or go",
+        "Only promise to look in again if you really will",
+        "If falling asleep stays hard for weeks, or your child is very afraid at night, talk to your pediatrician"
+      ],
+      "strategies": [
+        {
+          "id": "one_answer",
+          "name": "One Answer for One More Thing",
+          "difficulty": "easy",
+          "timeRequired": "immediate",
+          "why_it_works": "Often it isn't about the water, it's about you. A short answer that stays the same shows that you're there, without starting the evening again. If your child really needs something, like the toilet, help quietly and say goodnight again.",
+          "script": [
+            "I hear you. You want one more thing.",
+            "You had your water and your hug. Now it's time to sleep.",
+            "I'm in the kitchen. I'm close by.",
+            "In the morning you get the first hug."
+          ],
+          "mantra": "I can be kind and still be done for today."
+        },
+        {
+          "id": "walk_back_quietly",
+          "name": "Walk Back Quietly",
+          "difficulty": "intermediate",
+          "timeRequired": "5-10 minutes",
+          "why_it_works": "Talking, explaining and scolding all make getting up more interesting. The same quiet walk every time makes it predictable. If your child comes out again, say only the last line.",
+          "script": [
+            "You got up. I'll take you back to bed.",
+            "Give me your hand. We'll walk together.",
+            "Here's your pillow. Here's your blanket.",
+            "Goodnight. I love you."
+          ],
+          "mantra": "Same way, same words, as often as it takes."
+        },
+        {
+          "id": "stay_a_little_less",
+          "name": "Stay, and Do a Little Less",
+          "difficulty": "easy",
+          "timeRequired": "10-20 minutes",
+          "why_it_works": "Some children can't settle yet without someone there. Staying is not a mistake. If it works for you, stop after the third line. If you want to change it, use the last line, move the chair in small steps over many evenings, and tell your child during the day.",
+          "script": [
+            "I'm staying with you. I'm sitting next to your bed.",
+            "I'm quiet now. You can hold my hand.",
+            "You don't have to sleep right away. Just lie down and rest.",
+            "Tonight my chair is a bit closer to the door. You can still see me."
+          ],
+          "mantra": "Needing me is not a bad habit. I decide if we change it, and when."
+        }
+      ]
     }
   ],
   "universal_phrases": [

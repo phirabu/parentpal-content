@@ -109,7 +109,7 @@
           "timeRequired": "sofort",
           "why_it_works": "Räumliche Trennung verhindert Eskalation und gibt beiden Kindern Raum, sich zu beruhigen, bevor sie ans Problemlösen gehen.",
           "script": [
-            "Ich seh greifende Hände und hör laute Stimmen. Ich pass auf, dass niemand wehtut.",
+            "Ich seh greifende Hände und hör laute Stimmen. Ich pass auf, dass niemandem etwas passiert.",
             "Sarah, komm mal mit mir in die Küche. Jake, du bleibst bitte hier.",
             "Wenn ihr beide ruhig seid, reden wir über das Spielzeug.",
             "Gerade sorg ich erst mal dafür, dass alle sicher sind."
@@ -377,7 +377,7 @@
           "why_it_works": "Das Verhalten sofort zu stoppen und trotzdem das Gefühl anzuerkennen, zeigt, dass alle Gefühle okay sind, aber nicht jede Handlung. Alternativen anzubieten gibt ihm einen Weg, sich trotzdem auszudrücken.",
           "script": [
             "Ich lass dich nicht schlagen. Ich pass auf, dass alle sicher sind.",
-            "Ich halt dich fest oder geh weg, damit niemand wehtut.",
+            "Ich bring dich ein Stück weg oder geh selbst weg, damit niemandem etwas passiert.",
             "Du hast große Gefühle, UND schlagen geht trotzdem nicht.",
             "Wenn du wieder ruhig bist, reden wir darüber, was passiert ist."
           ],
@@ -862,8 +862,8 @@
           "timeRequired": "Tage bis Wochen",
           "why_it_works": "Zwang erzeugt nur Trauma. Schrittweise Gewöhnung lässt dein Kind in seinem eigenen Tempo Vertrauen aufbauen. Jeder kleine Schritt macht Mut für den nächsten.",
           "script": [
-            "Du kannst dein Kacka in die Windel machen, in deinem Zimmer. Ganz in Ruhe.",
-            "Magst du dein Kacka mal im Bad in die Windel machen? Nur zum Ausprobieren.",
+            "Du kannst deine Kacka in die Windel machen, in deinem Zimmer. Ganz in Ruhe.",
+            "Magst du deine Kacka mal im Bad in die Windel machen? Nur zum Ausprobieren.",
             "Magst du dich mal mit Windel aufs Töpfchen setzen? Nur zum Üben.",
             "Du kommst jedes Mal ein Stückchen weiter. Dein Körper lernt das ganz von allein."
           ],
@@ -938,7 +938,7 @@
           "script": [
             "Manchmal gewinnen wir, manchmal verlieren wir. So sind Spiele nun mal, bei allen.",
             "Heute verlieren heißt nicht, immer zu verlieren. Willst du nochmal spielen?",
-            "Sag mir stattdessen \"ich bin richtig enttäuscht, dass ich nicht gewonnen habe\" statt zu werfen.",
+            "Sag mir lieber \"ich bin richtig enttäuscht, dass ich nicht gewonnen habe\", statt zu werfen.",
             "Ich bin stolz auf dich, dass du am Tisch geblieben bist, auch wenn's schwer war."
           ],
           "mantra": "Verlieren tut ihm gerade weh. Das ist kein schlechtes Benehmen, das zeigt nur, wie sehr es ihm wichtig war."
@@ -1298,7 +1298,7 @@
           "script": [
             "Sowas passiert. Lass uns das zusammen aufräumen, als Team.",
             "Wenn nächstes Mal sowas passiert, kannst du's mir einfach sagen. Ich versprech dir, ruhig zu bleiben.",
-            "Sag mir stattdessen \"ich mach mir Sorgen, dass du sauer wirst\" statt eine Geschichte zu erfinden.",
+            "Sag mir lieber \"ich mach mir Sorgen, dass du sauer wirst\", statt eine Geschichte zu erfinden.",
             "Ich hab dich lieb, egal was ist. Ein Problem können wir immer gemeinsam lösen."
           ],
           "mantra": "Das ist emotionale Kommunikation, kein Charakterfehler. Meine Aufgabe ist, die Wahrheit sicher zu machen."
@@ -1713,7 +1713,7 @@
           "why_it_works": "Passiert dasselbe immer wieder, obwohl du jedes Mal ruhig reagierst, fehlt einfach eine Fähigkeit. Härtere Strafe braucht es dafür nicht. Dem Greif- oder Schlag-Impuls einen festen, geübten Ort zu geben, gemeinsam entschieden in einem ruhigen Moment, ist das, was ihn tatsächlich verändert.",
           "script": [
             "Wenn das Baby deinen Sachen nahekommt, kriegt dein Körper einen großen Schub zum Greifen oder Schlagen. Der Schub ist okay, schlagen nicht. Lass uns dem Schub einen Ort geben, wo er hinkann.",
-            "Was könnten deine Hände stattdessen tun. Dieses Kissen ganz fest drücken, oder mich suchen kommen?",
+            "Was könnten deine Hände stattdessen tun? Dieses Kissen ganz fest drücken oder mich suchen kommen?",
             "Ich bleib in der Nähe, wenn ihr beide zusammen seid, damit ich helfen kann, bevor es zu groß wird.",
             "Das passiert immer wieder, weil noch was fehlt, nicht weil du böse bist. Wir finden das gemeinsam raus."
           ],
@@ -2136,6 +2136,126 @@
             "Was könntest du das nächste Mal mit dem Gefühl machen, wenn es wieder auftaucht?"
           ],
           "mantra": "Das echte Lernen passiert später, unter vier Augen, nicht vor irgendjemandem."
+        }
+      ]
+    },
+    {
+      "id": "hitting_while_laughing",
+      "title": "Wenn dein Kind haut und dabei lacht",
+      "scenario": "Dein Kind haut dich und grinst dabei, oder es haut aus heiterem Himmel. Du sagst Nein, und es macht gleich weiter",
+      "icon": "✋",
+      "ageRange": "2-6 Jahre",
+      "moment": "big_feelings",
+      "prevention_tips": [
+        "Mit allen, die dein Kind betreuen, denselben kurzen Satz absprechen",
+        "Darauf achten, wann es passiert: wenn viel los ist, nach einem langen Tag oder wenn du gerade beschäftigt bist",
+        "Andere Wege üben, \"Spiel mit mir\" zu sagen: antippen, abklatschen oder \"Fang mich!\" rufen",
+        "Ab und zu selbst eine Runde Toben anfangen, mit klarem Anfang und klarem Ende",
+        "Erst später über das Hauen reden, in einem Satz, nicht direkt danach",
+        "Wenn sich jemand verletzt oder es über mehrere Wochen nicht besser wird, in der Kinderarztpraxis nachfragen"
+      ],
+      "strategies": [
+        {
+          "id": "block_and_stay_plain",
+          "name": "Abwehren und ruhig bleiben",
+          "difficulty": "einfach",
+          "timeRequired": "sofort",
+          "why_it_works": "Wenn ein Kind beim Hauen lacht, muss das nicht böse gemeint sein. Vielleicht ist es aufgedreht, unsicher oder neugierig, was du jetzt machst. Eine große Reaktion macht es erst richtig spannend. Ein ruhiger Arm und wenige Worte nehmen dem Ganzen den Reiz.",
+          "script": [
+            "Stopp. Meine Hand ist dazwischen. Hauen geht nicht.",
+            "Du lachst. Ich nicht. Das hat wehgetan.",
+            "Ich halte meinen Arm davor. So kannst du mich nicht hauen.",
+            "Hände runter. Dann machen wir weiter."
+          ],
+          "mantra": "Das Lachen ist nicht gegen mich. Ich darf hier der langweilige Teil sein."
+        },
+        {
+          "id": "when_it_happens_again",
+          "name": "Wenn es gleich wieder haut",
+          "difficulty": "mittel",
+          "timeRequired": "sofort",
+          "why_it_works": "Denselben Satz noch einmal zu sagen, nur lauter, hilft kleinen Kindern selten beim Aufhören. Nach dem ersten Satz zählt, was du tust. Ein bisschen Abstand ist keine Strafe. Er zeigt: Du meinst es ernst, und du kommst wieder.",
+          "script": [
+            "Du haust wieder. Jetzt geh ich ein Stück weg.",
+            "Ich sitz hier drüben. Ich seh dich noch.",
+            "Wenn du haust, spiel ich nicht mit.",
+            "Jetzt komm ich wieder. Wir probieren es nochmal."
+          ],
+          "mantra": "Gesagt hab ich es schon. Jetzt tu ich es. Einen besseren Satz brauche ich nicht."
+        },
+        {
+          "id": "give_the_hands_a_game",
+          "name": "Den Händen ein Spiel geben",
+          "difficulty": "einfach",
+          "timeRequired": "5-10 Minuten",
+          "why_it_works": "Manche Kinder hauen, weil sie dich wollen, und nicht, weil sie wütend sind. So lernt dein Kind, wie es anders fragen kann. Warte, bis das Hauen aufgehört hat. Sonst wird Hauen zum Startzeichen fürs Spielen.",
+          "script": [
+            "Willst du mit mir spielen? Dann sag: \"Spiel mit mir!\"",
+            "Klatsch mich ab. Hier, auf meine Hand.",
+            "Jetzt drück gegen meine Hände. So fest du kannst!",
+            "Noch einmal drücken. Drei, zwei, eins, fertig."
+          ],
+          "mantra": "Vielleicht will mein Kind mich und keinen Streit. Ich zeig ihm, wie es besser fragen kann."
+        }
+      ]
+    },
+    {
+      "id": "after_goodnight",
+      "title": "Nach dem Gutenachtsagen",
+      "scenario": "Das Licht ist aus. Dein Kind ruft, kommt aus dem Zimmer, will noch etwas oder kann ohne dich nicht einschlafen",
+      "icon": "🚪",
+      "ageRange": "2-8 Jahre",
+      "moment": "bedtime",
+      "prevention_tips": [
+        "Letzte Wünsche klären, bevor das Licht ausgeht: trinken, Klo, kuscheln, Kuscheltier",
+        "Tagsüber erzählen, was nach dem Gutenachtsagen passiert",
+        "Ab etwa 3 Jahren: eine Karte für einen Extrawunsch geben. Ist sie eingelöst, ist sie weg",
+        "Schon vor dem Abend entscheiden, ob du bleibst oder gehst",
+        "Nur versprechen, nochmal reinzuschauen, wenn du es auch wirklich machst",
+        "Wenn das Einschlafen wochenlang schwer bleibt oder dein Kind nachts große Angst hat, in der Kinderarztpraxis nachfragen"
+      ],
+      "strategies": [
+        {
+          "id": "one_answer",
+          "name": "Eine Antwort auf jeden Extrawunsch",
+          "difficulty": "einfach",
+          "timeRequired": "sofort",
+          "why_it_works": "Oft geht es gar nicht ums Wasser, sondern um dich. Eine kurze Antwort, die immer gleich bleibt, zeigt: Du bist da, aber der Abend fängt nicht von vorn an. Muss dein Kind wirklich etwas, zum Beispiel aufs Klo, dann hilf ihm leise und sag nochmal Gute Nacht.",
+          "script": [
+            "Ich hör dich. Du willst noch was.",
+            "Du hast getrunken, und wir haben gekuschelt. Jetzt wird geschlafen.",
+            "Ich bin in der Küche. Ganz in deiner Nähe.",
+            "Morgen früh kuscheln wir als Erstes."
+          ],
+          "mantra": "Ich kann lieb sein und trotzdem Feierabend haben."
+        },
+        {
+          "id": "walk_back_quietly",
+          "name": "Leise zurückbringen",
+          "difficulty": "mittel",
+          "timeRequired": "5-10 Minuten",
+          "why_it_works": "Reden, erklären und schimpfen machen das Aufstehen nur spannender. Derselbe leise Weg zurück macht es vorhersehbar. Kommt dein Kind wieder raus, sag nur noch den letzten Satz.",
+          "script": [
+            "Du bist aufgestanden. Ich bring dich zurück ins Bett.",
+            "Gib mir deine Hand. Wir gehen zusammen.",
+            "Hier ist dein Kissen. Hier ist deine Decke.",
+            "Gute Nacht. Ich hab dich lieb."
+          ],
+          "mantra": "Derselbe Weg, dieselben Worte, so oft es nötig ist."
+        },
+        {
+          "id": "stay_a_little_less",
+          "name": "Dableiben und langsam weniger machen",
+          "difficulty": "einfach",
+          "timeRequired": "10-20 Minuten",
+          "why_it_works": "Manche Kinder kommen noch nicht zur Ruhe, wenn niemand da ist. Dableiben ist kein Fehler. Passt es für dich so, dann hör nach dem dritten Satz auf. Willst du es ändern, nimm den letzten Satz dazu, rück den Stuhl über viele Abende in kleinen Schritten weiter und erzähl deinem Kind tagsüber davon.",
+          "script": [
+            "Ich bleib bei dir. Ich sitz neben deinem Bett.",
+            "Ich bin jetzt leise. Du darfst meine Hand halten.",
+            "Du musst nicht sofort schlafen. Leg dich hin und ruh dich aus.",
+            "Heute steht mein Stuhl ein Stück näher an der Tür. Du kannst mich noch sehen."
+          ],
+          "mantra": "Dass mein Kind mich braucht, ist keine schlechte Angewohnheit. Ob und wann wir das ändern, entscheide ich."
         }
       ]
     }

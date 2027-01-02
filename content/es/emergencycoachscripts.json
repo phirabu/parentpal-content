@@ -2138,6 +2138,126 @@
           "mantra": "El verdadero aprendizaje pasa después, en privado, no delante de nadie más."
         }
       ]
+    },
+    {
+      "id": "hitting_while_laughing",
+      "title": "Cuando pega y se ríe",
+      "scenario": "Tu hijo te pega con una sonrisa, o de la nada, y lo vuelve a hacer justo después de que le dices que no",
+      "icon": "✋",
+      "ageRange": "2-6 años",
+      "moment": "big_feelings",
+      "prevention_tips": [
+        "Acordar una misma frase corta con todas las personas que cuidan a tu hijo",
+        "Fijarte en cuándo pasa: con mucha gente, después de un día largo o cuando tienes la cabeza en otra cosa",
+        "Practicar otras formas de decir \"juega conmigo\": tocarte el brazo, chocar las manos o gritar \"¡atrápame!\"",
+        "Empezar tú de vez en cuando un juego movido, con un principio y un final claros",
+        "Hablar de los golpes más tarde, en una sola frase, no justo después",
+        "Si alguien se lastima o la situación no mejora en varias semanas, consultar con el pediatra"
+      ],
+      "strategies": [
+        {
+          "id": "block_and_stay_plain",
+          "name": "Frenar el golpe con calma",
+          "difficulty": "fácil",
+          "timeRequired": "inmediato",
+          "why_it_works": "Que un niño se ría al pegar no quiere decir que lo haga con maldad. Puede ser emoción, nervios o curiosidad por ver qué haces. Una reacción grande vuelve el momento más interesante. Un brazo tranquilo y pocas palabras le quitan la gracia.",
+          "script": [
+            "Alto. Mi mano está en medio. No se pega.",
+            "Tú te ríes. Yo no. Eso me dolió.",
+            "Pongo mi brazo aquí. Así no me puedes pegar.",
+            "Baja las manos. Después seguimos."
+          ],
+          "mantra": "Su risa no es una ofensa. Yo puedo ser la parte aburrida de este momento."
+        },
+        {
+          "id": "when_it_happens_again",
+          "name": "Cuando vuelve a pegar",
+          "difficulty": "intermedio",
+          "timeRequired": "inmediato",
+          "why_it_works": "Repetir la misma frase, solo que más fuerte, casi nunca ayuda a un niño pequeño a parar. Después de la primera frase, cuenta lo que haces. Un poco de distancia no es un castigo. Le muestra que hablas en serio y que vas a volver.",
+          "script": [
+            "Pegaste otra vez. Ahora me alejo un poco.",
+            "Me siento aquí. Todavía te veo.",
+            "Si pegas, no juego.",
+            "Ya vuelvo contigo. Lo intentamos otra vez."
+          ],
+          "mantra": "Ya lo dije una vez. Ahora lo hago. No necesito una frase mejor."
+        },
+        {
+          "id": "give_the_hands_a_game",
+          "name": "Un juego para las manos",
+          "difficulty": "fácil",
+          "timeRequired": "5-10 minutos",
+          "why_it_works": "Algunos niños pegan porque te buscan, no porque estén enojados. Así aprende otra manera de pedírtelo. Espera a que deje de pegar, para que los golpes no sean la señal de que empieza el juego.",
+          "script": [
+            "¿Quieres jugar conmigo? Entonces di: \"¡Juega conmigo!\"",
+            "Choca esos cinco. Aquí, en mi mano.",
+            "Ahora empuja mis manos. ¡Con todas tus fuerzas!",
+            "El último empujón. Tres, dos, uno, ¡ya!"
+          ],
+          "mantra": "Quizás me busca a mí, no una pelea. Puedo enseñarle una mejor manera de pedirlo."
+        }
+      ]
+    },
+    {
+      "id": "after_goodnight",
+      "title": "Después de las buenas noches",
+      "scenario": "La luz ya está apagada y tu hijo te llama, sale del cuarto, pide una cosa más o no puede dormirse sin ti",
+      "icon": "🚪",
+      "ageRange": "2-8 años",
+      "moment": "bedtime",
+      "prevention_tips": [
+        "Preguntar por los últimos deseos antes de apagar la luz: agua, baño, abrazo, peluche",
+        "Contarle durante el día qué pasa después de las buenas noches",
+        "Desde los 3 años, más o menos: darle una tarjeta para un deseo extra. Cuando la usa, se acabó",
+        "Decidir antes de que llegue la noche si te quedas o te vas",
+        "Prometer que vas a volver a asomarte solo si de verdad lo vas a hacer",
+        "Si le sigue costando dormirse durante semanas o tiene mucho miedo por la noche, consultar con el pediatra"
+      ],
+      "strategies": [
+        {
+          "id": "one_answer",
+          "name": "Una sola respuesta para \"una cosa más\"",
+          "difficulty": "fácil",
+          "timeRequired": "inmediato",
+          "why_it_works": "Muchas veces no se trata del agua, sino de ti. Una respuesta corta y siempre igual le muestra que estás ahí, sin volver a empezar la noche. Si de verdad necesita algo, como ir al baño, ayúdalo sin hablar mucho y dale otra vez las buenas noches.",
+          "script": [
+            "Te escucho. Quieres una cosa más.",
+            "Ya tomaste agua y ya nos abrazamos. Ahora toca dormir.",
+            "Estoy en la cocina. Estoy cerquita.",
+            "Mañana temprano te doy el primer abrazo."
+          ],
+          "mantra": "Puedo dar cariño y aun así dar el día por terminado."
+        },
+        {
+          "id": "walk_back_quietly",
+          "name": "Acompañarlo de vuelta en silencio",
+          "difficulty": "intermedio",
+          "timeRequired": "5-10 minutos",
+          "why_it_works": "Hablar, explicar y regañar hacen que levantarse sea más interesante. El mismo camino tranquilo cada vez lo vuelve predecible. Si sale otra vez, di solo la última frase.",
+          "script": [
+            "Te levantaste. Te llevo de vuelta a la cama.",
+            "Dame la mano. Vamos juntos.",
+            "Aquí está tu almohada. Aquí está tu cobija.",
+            "Buenas noches. Te quiero mucho."
+          ],
+          "mantra": "El mismo camino, las mismas palabras, las veces que haga falta."
+        },
+        {
+          "id": "stay_a_little_less",
+          "name": "Quedarte y hacer cada vez un poco menos",
+          "difficulty": "fácil",
+          "timeRequired": "10-20 minutos",
+          "why_it_works": "Algunos niños todavía no logran calmarse si no hay alguien a su lado. Quedarte no es un error. Si a ti te funciona, termina en la tercera frase. Si quieres cambiarlo, agrega la última, mueve la silla poco a poco a lo largo de muchas noches y cuéntaselo durante el día.",
+          "script": [
+            "Me quedo contigo. Me siento al lado de tu cama.",
+            "Ahora estoy en silencio. Puedes tomarme de la mano.",
+            "No tienes que dormirte ya. Acuéstate y descansa.",
+            "Hoy mi silla está un poco más cerca de la puerta. Todavía puedes verme."
+          ],
+          "mantra": "Que me necesite no es una mala costumbre. Yo decido si lo cambiamos, y cuándo."
+        }
+      ]
     }
   ],
   "universal_phrases": [
